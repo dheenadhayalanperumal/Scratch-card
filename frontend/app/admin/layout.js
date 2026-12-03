@@ -286,13 +286,6 @@ export default function AdminLayout({ children }) {
     updateSpinStatus, refreshRecords,
   };
 
-  const initials = (settings.brandName || "?")
-    .split(/\s+/)
-    .map((w) => w[0])
-    .join("")
-    .slice(0, 2)
-    .toUpperCase();
-
   return (
     <div className={styles.shell}>
       <header className={styles.topnav}>
@@ -320,19 +313,14 @@ export default function AdminLayout({ children }) {
           <Link className={`${styles.iconBtn} ${styles.redeemQuick}`} href="/admin/redeem" aria-label="Redeem a coupon (scan QR)" title="Redeem a coupon — scan QR">
             <Icon name="scan" size={18} />
           </Link>
-          <a className={styles.iconBtn} href="/" target="_blank" rel="noreferrer" aria-label="View live page" title="View live page">
-            <Icon name="external" size={17} />
-          </a>
           <button
             type="button"
-            className={`${styles.btn} ${styles.btnGhost}`}
-            style={{ padding: "8px 12px", minHeight: 38 }}
+            className={`${styles.btn} ${styles.btnGhost} ${styles.signOutBtn}`}
             onClick={handleLogout}
-            title={adminMobile ? `Signed in as +91 ${adminMobile} — sign out` : "Sign out"}
+            title={adminMobile ? `Signed in as +91 ${adminMobile}` : "Sign out"}
           >
             Sign out
           </button>
-          <div className={styles.avatar} aria-hidden="true">{initials}</div>
         </div>
       </header>
 

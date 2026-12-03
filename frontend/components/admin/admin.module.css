@@ -210,16 +210,10 @@
 }
 .shell .navActions .btnGhost { color: #fff; }
 .navActions .btnGhost:hover:not(:disabled) { background: rgba(255, 255, 255, 0.1); }
-.avatar {
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: #fff;
-  color: var(--bottle);
-  font-size: 13px;
-  font-weight: 700;
+.signOutBtn {
+  padding: 8px 12px;
+  min-height: 38px;
+  white-space: nowrap;
 }
 
 /* ===== Page head ===== */
@@ -1659,7 +1653,6 @@
   .pills { grid-area: tabs; margin: 4px -12px 0; padding: 0 6px; min-height: 44px; }
   .pill { padding: 0 10px; font-size: 13.5px; }
   .brandMark { width: 32px; height: 32px; }
-  .avatar { display: none; }
   .navActions .iconBtn { display: none; }
   .navActions .redeemQuick { display: grid; }
   .pageHead { padding: 20px 14px 16px; gap: 14px; }
